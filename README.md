@@ -22,7 +22,7 @@ pip install torch==2.6.0+cu124 --index-url https://download.pytorch.org/whl/cu12
 - Obtain the Materna and Google workload datasets from [Materna](https://www.kaggle.com/datasets/kpiyush04/maternaworkloadtraces) and [Google](https://github.com/google/cluster-data/blob/master/ClusterData2019.md), respectively. Then process and place the dataset under `./dataset`.
 
 ### Train and Evaluate the Model
-- Use the scripts in the `./script` folder to train and evaluate DTOFormer. For example:
+- Use the scripts in the `./script` folder to train and evaluate DeCoR. For example:
 
 ```bash
 # For ByteDance
