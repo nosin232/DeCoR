@@ -1,4 +1,4 @@
-# DeCoR: Decoupled Channel Routing Network for Workload Forecasting in Cloud Data Centers
+# (IoT-J'26) DeCoR: Decoupled Channel Routing Network for Workload Forecasting in Cloud Data Centers
 
 Welcome to the official repository of *Decoupled Channel Routing Network for Workload Forecasting in Cloud Data Centers*. This codebase accompanies our work on multivariate workload forecasting in cloud data centers, published in the **IEEE Internet of Things Journal (IoT-J)**.
 
