@@ -47,6 +47,24 @@ bash ./script/materna/materna_3.sh
 ## Contacts
 If you have any questions or would like to use the code, please contact: `nimahbub@khu.ac.kr`
 
+---
+
+## Citation
+If you find our work useful in your research, please consider giving a star ⭐ and citation 📚:
+
+```bibtex
+@article{mahbub2026decor,
+  title={DeCoR: Decoupled Channel Routing Network for Workload Forecasting in Cloud Data Centers},
+  author={Mahbub, Nosin Ibna and Sinthia, Afsana Kabir and Huh, Eui-Nam and Hai, Tran Hoang and Jeong, Ki Moon},
+  journal={IEEE Internet of Things Journal},
+  year={2026},
+  publisher={IEEE}
+}
+```
+
+---
+
+
 ## Acknowledgement
 We appreciate the following GitHub repositories for their valuable codebases:
 
